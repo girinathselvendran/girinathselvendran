@@ -14,3 +14,66 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+👋 Hi, I'm Girinath Selvendran
+
+Senior Full Stack Developer (MERN)
+
+4.8+ Years Experience
+
+React | Node.js | TypeScript | PostgreSQL | MongoDB | Azure | AI
+
+Currently building AI-powered Workflow Management Systems.
+
+-----------------------------------
+
+Tech Stack
+
+Frontend
+React
+Next.js
+TypeScript
+Redux
+Tailwind CSS
+
+Backend
+Node.js
+Express.js
+Azure Functions
+REST API
+
+Database
+MongoDB
+PostgreSQL
+Redis
+MySQL
+
+Cloud
+Azure
+Docker
+Jenkins
+
+AI
+OpenAI API
+GitHub Copilot
+Cursor
+N8N
+
+-----------------------------------
+
+Current Focus
+
+✔ AI Integration
+✔ Scalable Backend
+✔ React Performance
+✔ System Design
+
+-----------------------------------
+
+Reach Me
+
+LinkedIn
+
+Portfolio
+
+Email
