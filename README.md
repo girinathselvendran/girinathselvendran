@@ -209,7 +209,7 @@ React • Framer Motion
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://girinath-selvendran-portfolio.vercel.app/">
 🌐 Portfolio
 </a>
 
