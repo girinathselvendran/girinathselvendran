@@ -136,13 +136,12 @@ React • Framer Motion
 
 ---
 
-# 🏅 GitHub Achievements
+## 🏅 GitHub Achievements
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/girinathselvendran/girinathselvendran/main/assets/github-achievements.png" width="900"/>
-
-</div>
+![Pull Shark](https://img.shields.io/badge/Pull%20Shark-🦈-blue)
+![Pair Extraordinaire](https://img.shields.io/badge/Pair%20Extraordinaire-🤝-orange)
+![YOLO](https://img.shields.io/badge/YOLO-🎉-ff69b4)
+![Arctic Code Vault](https://img.shields.io/badge/Arctic%20Code%20Vault-❄️-blueviolet)
 
 ---
 
