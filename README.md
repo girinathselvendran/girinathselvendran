@@ -140,7 +140,7 @@ React • Framer Motion
 
 <div align="center">
 
-<img src="./assets/github-achievements.png" alt="GitHub Achievements" width="850"/>
+<img src="https://raw.githubusercontent.com/girinathselvendran/girinathselvendran/main/assets/github-achievements.png" width="900"/>
 
 </div>
 
