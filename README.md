@@ -133,6 +133,17 @@ Modern animated portfolio.
 
 React • Framer Motion
 
+
+---
+
+# 🏅 GitHub Achievements
+
+<div align="center">
+
+<img src="./assets/github-achievements.png" alt="GitHub Achievements" width="850"/>
+
+</div>
+
 ---
 
 # 📈 GitHub Analytics
