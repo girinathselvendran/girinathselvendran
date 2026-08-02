@@ -173,16 +173,6 @@ React • Framer Motion
 
 ---
 
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/girinathselvendran/girinathselvendran/output/github-contribution-grid-snake.svg"/>
-
-</div>
-
----
-
 # 🎯 Currently Learning
 
 - System Design
